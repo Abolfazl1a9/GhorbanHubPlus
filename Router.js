@@ -6,7 +6,7 @@ function initRouter() {
 }
 
 function initRouterUseEffects() {
-     
+     LandingPageUseEffects()
 }
 
 document.addEventListener("DOMContentLoaded" , initRouter() , initRouterUseEffects())

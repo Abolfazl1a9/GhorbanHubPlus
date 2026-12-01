@@ -1,0 +1,35 @@
+.Pagination {
+  display: flex;
+  width: fit-content;
+  height: 40px;
+  width: 100%;
+  background: red;
+  justify-content: center;
+  align-items: center;
+}
+.Pagination > div {
+    margin: 0 10px;
+}
+.Pagination > div > button {
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    background: #0177B6;
+    color: white;
+}
+.Paginations-Btn-Grid {
+    display: flex;
+    gap: 8px;
+}
+.Paginations-Btn-Grid > button {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 25px;
+   height: 25px;
+}
+
+.Prev-btn > button,
+.next-btn > button {
+    padding: 5px 10px;
+}
