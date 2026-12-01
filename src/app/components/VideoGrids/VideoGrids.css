@@ -1,0 +1,10 @@
+.Video-GridsScrin{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+width: 100%;
+background: #0177B6;
+flex-wrap: wrap;
+
+}

@@ -1,12 +1,12 @@
 import { LandingPage , LandingPageUseEffects} from "./src/app/Page.js";
 
 
-function initRouter() {
-    document.getElementById("root").innerHTML = `${LandingPage()}`
+async function initRouter() {
+    document.getElementById("root").innerHTML =await LandingPage()
 }
 
 function initRouterUseEffects() {
      LandingPageUseEffects()
 }
 
-document.addEventListener("DOMContentLoaded" , initRouter() , initRouterUseEffects())
+document.addEventListener('DOMContentLoaded' , initRouter() , initRouterUseEffects())
