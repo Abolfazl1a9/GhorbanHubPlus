@@ -2,7 +2,7 @@
 
 export function LandingPage() {
     return `
-       kos
+       
      `
 } 
 
